@@ -1,0 +1,118 @@
+[
+  {
+    "id": "dial_phone_01",
+    "scene": "phone",
+    "title": "接听客户来电",
+    "lines": [
+      {"speaker": "You", "text": "Good morning, ABC Company. This is Sarah speaking. How may I assist you?"},
+      {"speaker": "Client", "text": "Good morning. This is John from XYZ Corp. I'd like to speak with Mr. Chen, please."},
+      {"speaker": "You", "text": "Let me check if he's available. May I ask what this is regarding?"},
+      {"speaker": "Client", "text": "It's about the contract renewal for next quarter."},
+      {"speaker": "You", "text": "Thank you. Please hold for a moment while I transfer your call."},
+      {"speaker": "Client", "text": "Sure, thank you."},
+      {"speaker": "You", "text": "I'm sorry, Mr. Chen is in a meeting right now. Can I take a message?"},
+      {"speaker": "Client", "text": "Yes, please. Could you ask him to call me back this afternoon?"},
+      {"speaker": "You", "text": "Of course. I'll make sure he gets the message. Is there anything else I can help with?"},
+      {"speaker": "Client", "text": "No, that's all. Thank you for your help."},
+      {"speaker": "You", "text": "You're welcome. Have a great day!"}
+    ]
+  },
+  {
+    "id": "dial_schedule_01",
+    "scene": "schedule",
+    "title": "安排部门会议",
+    "lines": [
+      {"speaker": "You", "text": "Hi everyone, I'd like to schedule a team meeting for this week. Would Thursday at 2 PM work for everyone?"},
+      {"speaker": "Colleague A", "text": "Thursday at 2 works for me."},
+      {"speaker": "Colleague B", "text": "I have a conflict at 2 PM. Could we do 3 PM instead?"},
+      {"speaker": "You", "text": "Let me check the conference room availability for 3 PM."},
+      {"speaker": "You", "text": "Yes, Room 302 is available at 3 PM on Thursday. Shall we book it?"},
+      {"speaker": "Colleague A", "text": "3 PM is fine with me."},
+      {"speaker": "Colleague B", "text": "Works perfectly, thank you!"},
+      {"speaker": "You", "text": "Great! I'll send out a calendar invitation with the agenda shortly."}
+    ]
+  },
+  {
+    "id": "dial_visitor_01",
+    "scene": "visitor",
+    "title": "接待来访客人",
+    "lines": [
+      {"speaker": "You", "text": "Good afternoon! Welcome to ABC Company. How may I help you?"},
+      {"speaker": "Visitor", "text": "Hi, I'm Lisa Wang from Global Partners. I have a 2 o'clock appointment with Mr. Zhang."},
+      {"speaker": "You", "text": "Yes, Ms. Wang. We've been expecting you. Please have a seat and I'll let Mr. Zhang know you're here."},
+      {"speaker": "Visitor", "text": "Thank you."},
+      {"speaker": "You", "text": "Would you like some coffee or tea while you wait?"},
+      {"speaker": "Visitor", "text": "A cup of green tea would be lovely, thank you."},
+      {"speaker": "You", "text": "Of course. I'll be right back. Mr. Zhang will be with you shortly."}
+    ]
+  },
+  {
+    "id": "dial_email_01",
+    "scene": "email",
+    "title": "邮件跟进项目进度",
+    "lines": [
+      {"speaker": "You (email)", "text": "Dear Mark, I'm writing to follow up on the status of the Q3 report. Could you please let me know when it will be ready for review?"},
+      {"speaker": "Mark (email)", "text": "Hi Sarah, thanks for following up. I'm almost done with the report. I should have it ready by tomorrow afternoon."},
+      {"speaker": "You (email)", "text": "Thank you for the update, Mark. Please let me know if you need any assistance from my side."},
+      {"speaker": "Mark (email)", "text": "Actually, could you help me pull the sales data for July and August? That would be a great help."},
+      {"speaker": "You (email)", "text": "Absolutely. I'll send you the data within the hour. Looking forward to seeing the final report."}
+    ]
+  },
+  {
+    "id": "dial_complaint_01",
+    "scene": "complaint",
+    "title": "处理客户投诉",
+    "lines": [
+      {"speaker": "Client", "text": "I'm calling because I haven't received the shipment that was supposed to arrive yesterday."},
+      {"speaker": "You", "text": "I'm very sorry to hear that. Let me look into this right away. May I have your order number?"},
+      {"speaker": "Client", "text": "It's ORD-2024-0785."},
+      {"speaker": "You", "text": "Thank you. I can see here that there was a delay at the warehouse. I sincerely apologize for the inconvenience."},
+      {"speaker": "Client", "text": "When can I expect to receive it?"},
+      {"speaker": "You", "text": "I'll contact the warehouse immediately and make sure your order is prioritized. You should receive it by tomorrow. I'll also send you a tracking number by email."},
+      {"speaker": "Client", "text": "Okay, I appreciate that. Please make sure it doesn't happen again."},
+      {"speaker": "You", "text": "Absolutely. I'll personally follow up to ensure smooth delivery. Thank you for your patience and understanding."}
+    ]
+  },
+  {
+    "id": "dial_meeting_01",
+    "scene": "meeting",
+    "title": "项目进度会议",
+    "lines": [
+      {"speaker": "Manager", "text": "Let's kick off the meeting. First, let's go over the project status. Sarah, can you give us an update?"},
+      {"speaker": "You", "text": "Of course. The first phase is on track and within budget. We've completed the initial research and are moving into the design phase."},
+      {"speaker": "Manager", "text": "That's good to hear. What about the timeline for phase two?"},
+      {"speaker": "You", "text": "We're slightly behind schedule due to some technical issues, but we expect to catch up by next week."},
+      {"speaker": "Colleague", "text": "What kind of technical issues are we facing?"},
+      {"speaker": "You", "text": "There's a compatibility issue with the legacy system. Our IT team is working on a solution."},
+      {"speaker": "Manager", "text": "Alright, keep me posted on that. Let's move on to the budget review."}
+    ]
+  },
+  {
+    "id": "dial_travel_01",
+    "scene": "travel",
+    "title": "安排出差行程",
+    "lines": [
+      {"speaker": "Manager", "text": "Sarah, I need to visit our Shanghai office next Monday and Tuesday. Could you help me with the travel arrangements?"},
+      {"speaker": "You", "text": "Of course. Would you prefer to fly or take the high-speed train?"},
+      {"speaker": "Manager", "text": "The high-speed train would be more convenient. Please book a round-trip ticket."},
+      {"speaker": "You", "text": "Noted. Do you need hotel accommodation as well?"},
+      {"speaker": "Manager", "text": "Yes, please book a hotel near our Shanghai office for Monday night."},
+      {"speaker": "You", "text": "I'll take care of it. Would you like me to prepare an itinerary with all the details?"},
+      {"speaker": "Manager", "text": "That would be great. Please also schedule a dinner meeting with the Shanghai team."},
+      {"speaker": "You", "text": "Will do. I'll send you the complete itinerary by end of day."}
+    ]
+  },
+  {
+    "id": "dial_reminder_01",
+    "scene": "reminder",
+    "title": "提醒截止日期",
+    "lines": [
+      {"speaker": "You (email)", "text": "Dear team, this is a friendly reminder that the monthly expense reports are due this Friday, October 27th."},
+      {"speaker": "Colleague", "text": "Thanks for the reminder, Sarah. I'll submit mine by tomorrow."},
+      {"speaker": "You (email)", "text": "Please make sure to attach all receipts and use the updated template. Let me know if you have any questions."},
+      {"speaker": "Colleague", "text": "Could you send me the updated template? I think I'm using an older version."},
+      {"speaker": "You (email)", "text": "Of course! I've attached it here. Also, please note that the finance department has asked us to include project codes this month."},
+      {"speaker": "Colleague", "text": "Got it. Thanks for the heads up!"}
+    ]
+  }
+]

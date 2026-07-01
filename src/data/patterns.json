@@ -1,0 +1,386 @@
+[
+  {
+    "id": "meeting_001",
+    "english": "Let's kick off the meeting by discussing the agenda.",
+    "chinese": "我们先从讨论议程开始会议。",
+    "category": "meeting",
+    "keywords": ["kick off", "agenda"],
+    "note": "\"kick off\" 是非正式表达，意为\"开始\"，常用于会议或活动开场"
+  },
+  {
+    "id": "meeting_002",
+    "english": "Could you please elaborate on that point?",
+    "chinese": "您能详细说明一下那一点吗？",
+    "category": "meeting",
+    "keywords": ["elaborate on"],
+    "note": "\"elaborate on\" 是礼貌地请对方展开说明的表达"
+  },
+  {
+    "id": "meeting_003",
+    "english": "I'd like to propose a new approach to this problem.",
+    "chinese": "我想针对这个问题提出一个新方案。",
+    "category": "meeting",
+    "keywords": ["propose", "approach"],
+    "note": "\"propose\" 比 \"suggest\" 更正式，适合会议场合"
+  },
+  {
+    "id": "meeting_004",
+    "english": "What's your take on this matter?",
+    "chinese": "您对此事有什么看法？",
+    "category": "meeting",
+    "keywords": ["take on"],
+    "note": "\"take on\" = opinion/view，是征求意见的地道口语"
+  },
+  {
+    "id": "meeting_005",
+    "english": "Let's table this discussion for now and move on to the next item.",
+    "chinese": "我们先搁置这个讨论，进入下一项。",
+    "category": "meeting",
+    "keywords": ["table", "move on"],
+    "note": "\"table\" 在美式英语中意为\"搁置\"，英式英语中相反意为\"提出讨论\""
+  },
+  {
+    "id": "meeting_006",
+    "english": "Are we all on the same page with this decision?",
+    "chinese": "我们对这个决定是否达成共识？",
+    "category": "meeting",
+    "keywords": ["on the same page"],
+    "note": "\"on the same page\" 是高频商务习语，意为\"达成共识/理解一致\""
+  },
+  {
+    "id": "meeting_007",
+    "english": "Let's wrap up the meeting with action items.",
+    "chinese": "我们以行动项结束会议。",
+    "category": "meeting",
+    "keywords": ["wrap up", "action items"],
+    "note": "\"wrap up\" = 结束，\"action items\" = 待办事项"
+  },
+  {
+    "id": "meeting_008",
+    "english": "I'm afraid I disagree with your proposal. Here's why.",
+    "chinese": "恐怕我不同意您的提议，原因是……",
+    "category": "meeting",
+    "keywords": ["I'm afraid", "disagree with"],
+    "note": "\"I'm afraid\" 是软化反对意见的礼貌表达"
+  },
+  {
+    "id": "meeting_009",
+    "english": "Can we summarize the key points discussed so far?",
+    "chinese": "我们能总结一下目前讨论的要点吗？",
+    "category": "meeting",
+    "keywords": ["summarize", "key points", "so far"],
+    "note": "\"so far\" = 到目前为止，会议中场总结的常用表达"
+  },
+  {
+    "id": "meeting_010",
+    "english": "Thank you all for your valuable input today.",
+    "chinese": "感谢大家今天的宝贵意见。",
+    "category": "meeting",
+    "keywords": ["valuable input"],
+    "note": "\"input\" 在这里意为\"意见/建议\"，比 \"opinion\" 更商务化"
+  },
+  {
+    "id": "email_001",
+    "english": "Hope this email finds you well.",
+    "chinese": "希望这封邮件能让您一切顺利。",
+    "category": "email",
+    "keywords": ["finds you well"],
+    "note": "邮件开头的标准问候语，比 \"How are you\" 更正式"
+  },
+  {
+    "id": "email_002",
+    "english": "I'm writing to inquire about the status of our order.",
+    "chinese": "我写信是想咨询我们订单的状态。",
+    "category": "email",
+    "keywords": ["inquire about", "status"],
+    "note": "\"inquire about\" 是商务邮件中的常用动词"
+  },
+  {
+    "id": "email_003",
+    "english": "Please find attached the report for your review.",
+    "chinese": "附件是报告，请查收审核。",
+    "category": "email",
+    "keywords": ["find attached", "for your review"],
+    "note": "\"find attached\" 是邮件附件的标准表达"
+  },
+  {
+    "id": "email_004",
+    "english": "I would appreciate it if you could reply by Friday.",
+    "chinese": "如果您能在周五前回复，我将不胜感激。",
+    "category": "email",
+    "keywords": ["would appreciate it if"],
+    "note": "\"would appreciate it if\" 是礼貌催促的标准句式"
+  },
+  {
+    "id": "email_005",
+    "english": "Further to our conversation, here's the updated proposal.",
+    "chinese": "继我们的谈话，现附上更新后的方案。",
+    "category": "email",
+    "keywords": ["further to"],
+    "note": "\"further to\" = 继……之后，是邮件跟进时的正式开头"
+  },
+  {
+    "id": "email_006",
+    "english": "I'm reaching out to follow up on our last discussion.",
+    "chinese": "我写信是为了跟进我们上次的讨论。",
+    "category": "email",
+    "keywords": ["reaching out", "follow up on"],
+    "note": "\"reach out\" 是非正式但友好的\"联系\"表达"
+  },
+  {
+    "id": "email_007",
+    "english": "Please disregard my previous email. Here's the corrected version.",
+    "chinese": "请忽略我之前的邮件，此为更正版本。",
+    "category": "email",
+    "keywords": ["disregard", "corrected version"],
+    "note": "发错邮件时的标准补救表达"
+  },
+  {
+    "id": "email_008",
+    "english": "Looking forward to hearing from you at your earliest convenience.",
+    "chinese": "期待在您方便的时候尽快收到您的回复。",
+    "category": "email",
+    "keywords": ["at your earliest convenience"],
+    "note": "\"at your earliest convenience\" 是礼貌的\"尽快\"表达，不催促感"
+  },
+  {
+    "id": "phone_001",
+    "english": "Good morning, ABC Company. This is Sarah speaking. How may I assist you?",
+    "chinese": "早上好，ABC公司。我是Sarah。请问有什么可以帮您的？",
+    "category": "phone",
+    "keywords": ["How may I assist you"],
+    "note": "\"How may I assist you\" 比 \"How can I help you\" 更正式专业"
+  },
+  {
+    "id": "phone_002",
+    "english": "Please hold for a moment, I will check that for you.",
+    "chinese": "请稍等，我帮您查一下。",
+    "category": "phone",
+    "keywords": ["hold for a moment"],
+    "note": "\"hold\" = 不要挂断，电话用语"
+  },
+  {
+    "id": "phone_003",
+    "english": "Let me transfer you to the concerned department.",
+    "chinese": "我帮您转接到相关部门。",
+    "category": "phone",
+    "keywords": ["transfer", "concerned department"],
+    "note": "\"concerned department\" = 相关部门，比 \"related\" 更正式"
+  },
+  {
+    "id": "phone_004",
+    "english": "I'm sorry, Mr. Chen is not available at the moment. Can I take a message?",
+    "chinese": "抱歉，陈先生现在不在。我能帮您留言吗？",
+    "category": "phone",
+    "keywords": ["not available", "take a message"],
+    "note": "\"not available\" 比 \"not here\" 更礼貌专业"
+  },
+  {
+    "id": "phone_005",
+    "english": "Could you please call back later? They are in a meeting right now.",
+    "chinese": "您能稍后再打来吗？他们现在正在开会。",
+    "category": "phone",
+    "keywords": ["call back", "in a meeting"],
+    "note": "\"call back\" = 回电话"
+  },
+  {
+    "id": "schedule_001",
+    "english": "Could you please arrange a meeting with the client for next Tuesday?",
+    "chinese": "请问您能安排下周二与客户的会议吗？",
+    "category": "schedule",
+    "keywords": ["arrange a meeting"],
+    "note": "\"arrange\" 是安排会议的常用动词"
+  },
+  {
+    "id": "schedule_002",
+    "english": "Let me check the manager's availability. Please hold.",
+    "chinese": "让我查一下经理的时间。请稍等。",
+    "category": "schedule",
+    "keywords": ["check availability"],
+    "note": "\"availability\" = 有空的时间，日程安排的常用词"
+  },
+  {
+    "id": "schedule_003",
+    "english": "Would it be possible to reschedule our meeting to Thursday?",
+    "chinese": "是否有可能把我们的会议改到周四？",
+    "category": "schedule",
+    "keywords": ["reschedule", "would it be possible"],
+    "note": "\"Would it be possible to\" 是礼貌请求的万能句式"
+  },
+  {
+    "id": "schedule_004",
+    "english": "The meeting has been rescheduled to 3:00 PM.",
+    "chinese": "会议已改到下午3点。",
+    "category": "schedule",
+    "keywords": ["has been rescheduled"],
+    "note": "被动语态在商务通知中很常用，显得客观"
+  },
+  {
+    "id": "schedule_005",
+    "english": "I would like to invite you to attend the meeting on Friday at 3 PM.",
+    "chinese": "我想邀请您参加周五下午3点的会议。",
+    "category": "schedule",
+    "keywords": ["invite you to attend"],
+    "note": "正式会议邀请的标准句式"
+  },
+  {
+    "id": "schedule_006",
+    "english": "Let's schedule a follow-up meeting for next week.",
+    "chinese": "我们安排下周的跟进会议吧。",
+    "category": "schedule",
+    "keywords": ["follow-up meeting"],
+    "note": "\"follow-up\" = 跟进，商务场景高频词"
+  },
+  {
+    "id": "present_001",
+    "english": "Today, I will be presenting our quarterly performance results.",
+    "chinese": "今天，我将展示我们季度的业绩结果。",
+    "category": "presentation",
+    "keywords": ["presenting", "quarterly", "performance"],
+    "note": "\"quarterly\" = 每季度，商务汇报高频词"
+  },
+  {
+    "id": "present_002",
+    "english": "Let's take a look at the key metrics for this quarter.",
+    "chinese": "让我们看看本季度的关键指标。",
+    "category": "presentation",
+    "keywords": ["key metrics"],
+    "note": "\"metrics\" = 指标/数据，比 \"numbers\" 更专业"
+  },
+  {
+    "id": "present_003",
+    "english": "This slide illustrates our growth over the past year.",
+    "chinese": "这张幻灯片展示了过去一年的增长。",
+    "category": "presentation",
+    "keywords": ["illustrates", "over the past"],
+    "note": "\"illustrate\" 比 \"show\" 更正式"
+  },
+  {
+    "id": "present_004",
+    "english": "Please feel free to ask questions at any time.",
+    "chinese": "请随时提问。",
+    "category": "presentation",
+    "keywords": ["feel free to"],
+    "note": "\"feel free to\" 是鼓励对方做某事的友好表达"
+  },
+  {
+    "id": "present_005",
+    "english": "Here are the key takeaways from today's presentation.",
+    "chinese": "以下是今天演示的要点。",
+    "category": "presentation",
+    "keywords": ["key takeaways"],
+    "note": "\"takeaways\" = 要点/收获，商务演示常用收尾"
+  },
+  {
+    "id": "request_001",
+    "english": "Could you please send me the latest report?",
+    "chinese": "请问您能把最新的报告发给我吗？",
+    "category": "request",
+    "keywords": ["Could you please", "latest"],
+    "note": "\"Could you please\" 是最常用的礼貌请求句式"
+  },
+  {
+    "id": "request_002",
+    "english": "Would you mind helping me with this task?",
+    "chinese": "您介意帮我处理这个任务吗？",
+    "category": "request",
+    "keywords": ["Would you mind"],
+    "note": "\"Would you mind + V-ing\" 是比 \"Could you\" 更委婉的请求"
+  },
+  {
+    "id": "request_003",
+    "english": "It would be helpful if you could confirm by 5 PM.",
+    "chinese": "如果您能在下午5点前确认，那就太好了。",
+    "category": "request",
+    "keywords": ["It would be helpful if"],
+    "note": "\"It would be helpful if\" 是非常礼貌的请求表达"
+  },
+  {
+    "id": "request_004",
+    "english": "I was wondering if you could approve my leave request.",
+    "chinese": "我想请问您能否批准我的请假申请。",
+    "category": "request",
+    "keywords": ["I was wondering if"],
+    "note": "\"I was wondering if\" 是极度委婉的请求句式"
+  },
+  {
+    "id": "request_005",
+    "english": "I'm sorry for the delay. I'll get it done by end of day.",
+    "chinese": "抱歉延迟了。我会在今天下班前完成。",
+    "category": "request",
+    "keywords": ["sorry for the delay", "by end of day"],
+    "note": "\"by end of day\" (EOD) = 下班前，商务常用缩写"
+  },
+  {
+    "id": "request_006",
+    "english": "Please keep me posted on any updates.",
+    "chinese": "有任何更新请随时通知我。",
+    "category": "request",
+    "keywords": ["keep me posted"],
+    "note": "\"keep me posted\" = 随时告知进展，地道的商务口语"
+  },
+  {
+    "id": "negotiate_001",
+    "english": "What's your best offer for this service package?",
+    "chinese": "关于这个服务套餐，您的最优惠报价是多少？",
+    "category": "negotiation",
+    "keywords": ["best offer"],
+    "note": "\"best offer\" = 最优惠报价"
+  },
+  {
+    "id": "negotiate_002",
+    "english": "Let's find a win-win solution for both parties.",
+    "chinese": "让我们为双方找到一个双赢的解决方案。",
+    "category": "negotiation",
+    "keywords": ["win-win solution", "both parties"],
+    "note": "\"win-win\" 是商务谈判核心词汇"
+  },
+  {
+    "id": "negotiate_003",
+    "english": "This is our bottom line. We can't go any lower.",
+    "chinese": "这是我们的底线，不能再降了。",
+    "category": "negotiation",
+    "keywords": ["bottom line"],
+    "note": "\"bottom line\" 有两个含义：底线 / 最终结果"
+  },
+  {
+    "id": "followup_001",
+    "english": "I'm following up on our conversation from last week.",
+    "chinese": "我在跟进我们上周的谈话。",
+    "category": "followup",
+    "keywords": ["following up on"],
+    "note": "\"follow up on\" = 跟进，助理日常最高频短语之一"
+  },
+  {
+    "id": "followup_002",
+    "english": "Let me check and get back to you shortly.",
+    "chinese": "让我查一下，稍后回复您。",
+    "category": "followup",
+    "keywords": ["get back to you"],
+    "note": "\"get back to you\" = 回复你，万能回应句式"
+  },
+  {
+    "id": "followup_003",
+    "english": "I will send the meeting minutes by the end of today.",
+    "chinese": "我会在今天之内发送会议纪要。",
+    "category": "followup",
+    "keywords": ["meeting minutes", "by the end of"],
+    "note": "\"meeting minutes\" = 会议纪要（固定搭配）"
+  },
+  {
+    "id": "followup_004",
+    "english": "Please make sure to double-check the figures before submitting.",
+    "chinese": "提交前请务必再次核对数据。",
+    "category": "followup",
+    "keywords": ["double-check", "figures", "submitting"],
+    "note": "\"double-check\" = 再次核对，\"figures\" = 数字/数据"
+  },
+  {
+    "id": "followup_005",
+    "english": "Could you please keep me informed about any changes?",
+    "chinese": "如有任何变更，请通知我。",
+    "category": "followup",
+    "keywords": ["keep me informed"],
+    "note": "\"keep me informed\" = 让我知情，比 \"tell me\" 更正式"
+  }
+]

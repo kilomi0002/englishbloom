@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pink: #FF8FAB;
+  --color-pink-light: #FFE4EC;
+  --color-sky: #8ECAE6;
+  --color-sky-light: #E0F2FB;
+  --color-mint: #95D5B2;
+  --color-mint-light: #E0F5E9;
+  --color-cream: #FFFAF5;
+  --color-text: #4A4A4A;
+  --color-text-light: #8A8A8A;
+  --font-sans: 'Nunito', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: linear-gradient(135deg, #FFFAF5 0%, #FFF0F5 50%, #F0F8FF 100%);
+  min-height: 100vh;
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 500;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* 英文内容使用 Inter 字体 */
+.english-text {
+  font-family: 'Inter', 'Nunito', sans-serif;
+  font-weight: 500;
+}

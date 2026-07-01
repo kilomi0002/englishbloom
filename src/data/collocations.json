@@ -1,0 +1,422 @@
+[
+  {
+    "id": "vn_001",
+    "english": "make a decision",
+    "chinese": "做决定",
+    "example": "We need to make a decision by Friday.",
+    "type": "verb_noun",
+    "verb": "make",
+    "noun": "decision"
+  },
+  {
+    "id": "vn_002",
+    "english": "make progress",
+    "chinese": "取得进展",
+    "example": "The team is making great progress on the project.",
+    "type": "verb_noun",
+    "verb": "make",
+    "noun": "progress"
+  },
+  {
+    "id": "vn_003",
+    "english": "make a suggestion",
+    "chinese": "提建议",
+    "example": "Can I make a suggestion about the agenda?",
+    "type": "verb_noun",
+    "verb": "make",
+    "noun": "suggestion"
+  },
+  {
+    "id": "vn_004",
+    "english": "make an effort",
+    "chinese": "付出努力",
+    "example": "We should make an effort to improve communication.",
+    "type": "verb_noun",
+    "verb": "make",
+    "noun": "effort"
+  },
+  {
+    "id": "vn_005",
+    "english": "do research",
+    "chinese": "做研究",
+    "example": "I need to do some research before the meeting.",
+    "type": "verb_noun",
+    "verb": "do",
+    "noun": "research"
+  },
+  {
+    "id": "vn_006",
+    "english": "do business",
+    "chinese": "做生意",
+    "example": "We do business with companies in over 20 countries.",
+    "type": "verb_noun",
+    "verb": "do",
+    "noun": "business"
+  },
+  {
+    "id": "vn_007",
+    "english": "do your best",
+    "chinese": "尽力而为",
+    "example": "Just do your best and that's all we can ask for.",
+    "type": "verb_noun",
+    "verb": "do",
+    "noun": "best"
+  },
+  {
+    "id": "vn_008",
+    "english": "have a meeting",
+    "chinese": "开会",
+    "example": "We're having a meeting with the stakeholders at 10.",
+    "type": "verb_noun",
+    "verb": "have",
+    "noun": "meeting"
+  },
+  {
+    "id": "vn_009",
+    "english": "have a discussion",
+    "chinese": "进行讨论",
+    "example": "Let's have a discussion about the budget allocation.",
+    "type": "verb_noun",
+    "verb": "have",
+    "noun": "discussion"
+  },
+  {
+    "id": "vn_010",
+    "english": "have a look",
+    "chinese": "看一下",
+    "example": "Could you have a look at this report before I send it?",
+    "type": "verb_noun",
+    "verb": "have",
+    "noun": "look"
+  },
+  {
+    "id": "vn_011",
+    "english": "take responsibility",
+    "chinese": "承担责任",
+    "example": "You need to take responsibility for this task.",
+    "type": "verb_noun",
+    "verb": "take",
+    "noun": "responsibility"
+  },
+  {
+    "id": "vn_012",
+    "english": "take action",
+    "chinese": "采取行动",
+    "example": "We must take action to address the issue immediately.",
+    "type": "verb_noun",
+    "verb": "take",
+    "noun": "action"
+  },
+  {
+    "id": "vn_013",
+    "english": "take notes",
+    "chinese": "做笔记",
+    "example": "Could you take notes during the meeting?",
+    "type": "verb_noun",
+    "verb": "take",
+    "noun": "notes"
+  },
+  {
+    "id": "vn_014",
+    "english": "take a break",
+    "chinese": "休息一下",
+    "example": "Let's take a short break and reconvene in 10 minutes.",
+    "type": "verb_noun",
+    "verb": "take",
+    "noun": "break"
+  },
+  {
+    "id": "vn_015",
+    "english": "give a presentation",
+    "chinese": "做演示",
+    "example": "He gave an excellent presentation at the conference.",
+    "type": "verb_noun",
+    "verb": "give",
+    "noun": "presentation"
+  },
+  {
+    "id": "vn_016",
+    "english": "give feedback",
+    "chinese": "给予反馈",
+    "example": "Please give me your feedback on the draft proposal.",
+    "type": "verb_noun",
+    "verb": "give",
+    "noun": "feedback"
+  },
+  {
+    "id": "vn_017",
+    "english": "give an update",
+    "chinese": "提供更新",
+    "example": "Could you give us an update on the project status?",
+    "type": "verb_noun",
+    "verb": "give",
+    "noun": "update"
+  },
+  {
+    "id": "vn_018",
+    "english": "pay attention",
+    "chinese": "注意",
+    "example": "Please pay attention to the deadline for submissions.",
+    "type": "verb_noun",
+    "verb": "pay",
+    "noun": "attention"
+  },
+  {
+    "id": "vn_019",
+    "english": "keep in touch",
+    "chinese": "保持联系",
+    "example": "Let's keep in touch after the project wraps up.",
+    "type": "verb_noun",
+    "verb": "keep",
+    "noun": "touch"
+  },
+  {
+    "id": "vn_020",
+    "english": "save time",
+    "chinese": "节省时间",
+    "example": "Using templates can save a lot of time.",
+    "type": "verb_noun",
+    "verb": "save",
+    "noun": "time"
+  },
+  {
+    "id": "an_001",
+    "english": "heavy traffic",
+    "chinese": "交通拥堵",
+    "example": "I might be late due to heavy traffic.",
+    "type": "adj_noun",
+    "adjective": "heavy",
+    "noun": "traffic"
+  },
+  {
+    "id": "an_002",
+    "english": "high priority",
+    "chinese": "高优先级",
+    "example": "This task is a high priority for the team.",
+    "type": "adj_noun",
+    "adjective": "high",
+    "noun": "priority"
+  },
+  {
+    "id": "an_003",
+    "english": "tight deadline",
+    "chinese": "紧迫的截止日期",
+    "example": "We're working under a tight deadline this week.",
+    "type": "adj_noun",
+    "adjective": "tight",
+    "noun": "deadline"
+  },
+  {
+    "id": "an_004",
+    "english": "quick response",
+    "chinese": "快速响应",
+    "example": "Thank you for your quick response to my inquiry.",
+    "type": "adj_noun",
+    "adjective": "quick",
+    "noun": "response"
+  },
+  {
+    "id": "an_005",
+    "english": "deep understanding",
+    "chinese": "深刻理解",
+    "example": "She has a deep understanding of the market trends.",
+    "type": "adj_noun",
+    "adjective": "deep",
+    "noun": "understanding"
+  },
+  {
+    "id": "an_006",
+    "english": "key issue",
+    "chinese": "关键问题",
+    "example": "The key issue we need to address is the budget shortfall.",
+    "type": "adj_noun",
+    "adjective": "key",
+    "noun": "issue"
+  },
+  {
+    "id": "an_007",
+    "english": "valid point",
+    "chinese": "有道理的观点",
+    "example": "You raised a valid point during the discussion.",
+    "type": "adj_noun",
+    "adjective": "valid",
+    "noun": "point"
+  },
+  {
+    "id": "an_008",
+    "english": "competitive price",
+    "chinese": "有竞争力的价格",
+    "example": "We offer high quality at a competitive price.",
+    "type": "adj_noun",
+    "adjective": "competitive",
+    "noun": "price"
+  },
+  {
+    "id": "an_009",
+    "english": "bright future",
+    "chinese": "光明未来",
+    "example": "The company has a bright future ahead.",
+    "type": "adj_noun",
+    "adjective": "bright",
+    "noun": "future"
+  },
+  {
+    "id": "an_010",
+    "english": "strong coffee",
+    "chinese": "浓咖啡",
+    "example": "I need a strong coffee to start the day.",
+    "type": "adj_noun",
+    "adjective": "strong",
+    "noun": "coffee"
+  },
+  {
+    "id": "an_011",
+    "english": "low cost",
+    "chinese": "低成本",
+    "example": "We aim to provide a low cost solution for our clients.",
+    "type": "adj_noun",
+    "adjective": "low",
+    "noun": "cost"
+  },
+  {
+    "id": "an_012",
+    "english": "hard work",
+    "chinese": "努力工作",
+    "example": "Your hard work on this project is much appreciated.",
+    "type": "adj_noun",
+    "adjective": "hard",
+    "noun": "work"
+  },
+  {
+    "id": "an_013",
+    "english": "good idea",
+    "chinese": "好主意",
+    "example": "That's a good idea! Let's implement it.",
+    "type": "adj_noun",
+    "adjective": "good",
+    "noun": "idea"
+  },
+  {
+    "id": "an_014",
+    "english": "fast learner",
+    "chinese": "学习快的人",
+    "example": "She's a fast learner and adapted quickly to the new system.",
+    "type": "adj_noun",
+    "adjective": "fast",
+    "noun": "learner"
+  },
+  {
+    "id": "an_015",
+    "english": "bad habit",
+    "chinese": "坏习惯",
+    "example": "Procrastination is a bad habit we should all avoid.",
+    "type": "adj_noun",
+    "adjective": "bad",
+    "noun": "habit"
+  },
+  {
+    "id": "biz_001",
+    "english": "chair a meeting",
+    "chinese": "主持会议",
+    "example": "Mr. Wang will chair the meeting this afternoon.",
+    "type": "business"
+  },
+  {
+    "id": "biz_002",
+    "english": "close a deal",
+    "chinese": "成交",
+    "example": "We managed to close the deal after weeks of negotiation.",
+    "type": "business"
+  },
+  {
+    "id": "biz_003",
+    "english": "launch a product",
+    "chinese": "发布产品",
+    "example": "The company plans to launch the new product next month.",
+    "type": "business"
+  },
+  {
+    "id": "biz_004",
+    "english": "draw a conclusion",
+    "chinese": "得出结论",
+    "example": "After analyzing the data, we can draw a clear conclusion.",
+    "type": "business"
+  },
+  {
+    "id": "biz_005",
+    "english": "come to an agreement",
+    "chinese": "达成协议",
+    "example": "Both parties came to an agreement after the meeting.",
+    "type": "business"
+  },
+  {
+    "id": "biz_006",
+    "english": "make a profit",
+    "chinese": "盈利",
+    "example": "The company is expected to make a profit this quarter.",
+    "type": "business"
+  },
+  {
+    "id": "biz_007",
+    "english": "sales figures",
+    "chinese": "销售数据",
+    "example": "The sales figures for this quarter look promising.",
+    "type": "business"
+  },
+  {
+    "id": "biz_008",
+    "english": "annual turnover",
+    "chinese": "年营业额",
+    "example": "Our annual turnover exceeded expectations.",
+    "type": "business"
+  },
+  {
+    "id": "biz_009",
+    "english": "bear in mind",
+    "chinese": "记住/考虑到",
+    "example": "Please bear in mind that the deadline is next Monday.",
+    "type": "business"
+  },
+  {
+    "id": "biz_010",
+    "english": "meet the deadline",
+    "chinese": "赶上截止日期",
+    "example": "We need to work overtime to meet the deadline.",
+    "type": "business"
+  },
+  {
+    "id": "biz_011",
+    "english": "submit a report",
+    "chinese": "提交报告",
+    "example": "Please submit the expense report by Friday.",
+    "type": "business"
+  },
+  {
+    "id": "biz_012",
+    "english": "set a budget",
+    "chinese": "设定预算",
+    "example": "We need to set a budget for the upcoming event.",
+    "type": "business"
+  },
+  {
+    "id": "biz_013",
+    "english": "reach a target",
+    "chinese": "达成目标",
+    "example": "The sales team successfully reached their quarterly target.",
+    "type": "business"
+  },
+  {
+    "id": "biz_014",
+    "english": "allocate resources",
+    "chinese": "分配资源",
+    "example": "We need to allocate more resources to this project.",
+    "type": "business"
+  },
+  {
+    "id": "biz_015",
+    "english": "take minutes",
+    "chinese": "做会议记录",
+    "example": "Could you take minutes for today's meeting?",
+    "type": "business"
+  }
+]

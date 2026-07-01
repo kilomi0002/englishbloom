@@ -1,0 +1,212 @@
+[
+  {
+    "id": "listen_001",
+    "english": "The project is on track and within budget.",
+    "chinese": "项目按计划进行，在预算内。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_002",
+    "english": "We need to allocate more resources to meet the deadline.",
+    "chinese": "我们需要分配更多资源以满足截止日期。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_003",
+    "english": "Please provide a status update by close of business today.",
+    "chinese": "请在下班前提供状态更新。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_004",
+    "english": "The team has successfully completed the first phase of the project.",
+    "chinese": "团队已成功完成项目的第一阶段。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_005",
+    "english": "We are facing some delays due to unforeseen challenges.",
+    "chinese": "由于不可预见的挑战，我们面临一些延迟。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_006",
+    "english": "Let's prioritize the most critical tasks first.",
+    "chinese": "让我们优先处理最关键的任务。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_007",
+    "english": "The sales team exceeded their targets for the quarter.",
+    "chinese": "销售团队超额完成了本季度的目标。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_008",
+    "english": "Please ensure that all stakeholders are kept informed.",
+    "chinese": "请确保所有利益相关者都保持知情。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_009",
+    "english": "Could you clarify your position on this issue before we proceed?",
+    "chinese": "在我们继续之前，您能澄清您对此问题的立场吗？",
+    "category": "workplace",
+    "difficulty": "advanced"
+  },
+  {
+    "id": "listen_010",
+    "english": "I would like to express my sincere gratitude for your cooperation.",
+    "chinese": "我想对您的合作表达诚挚的感谢。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_011",
+    "english": "The data clearly shows an upward trend in sales over the past year.",
+    "chinese": "数据清楚地显示了过去一年销售的上升趋势。",
+    "category": "general",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_012",
+    "english": "Advances in technology have fundamentally changed the way we communicate.",
+    "chinese": "技术进步从根本上改变了我们交流的方式。",
+    "category": "general",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_013",
+    "english": "The concept of lifelong learning has become increasingly important.",
+    "chinese": "终身学习的概念变得越来越重要。",
+    "category": "general",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_014",
+    "english": "We need to schedule a follow-up meeting to discuss the proposal.",
+    "chinese": "我们需要安排一个跟进会议来讨论这个方案。",
+    "category": "workplace",
+    "difficulty": "easy"
+  },
+  {
+    "id": "listen_015",
+    "english": "I'm calling to confirm your appointment for tomorrow at 10 AM.",
+    "chinese": "我打电话来确认您明天上午10点的预约。",
+    "category": "workplace",
+    "difficulty": "easy"
+  },
+  {
+    "id": "listen_016",
+    "english": "Could you please send me the minutes from last week's meeting?",
+    "chinese": "请问您能把上周会议的纪要发给我吗？",
+    "category": "workplace",
+    "difficulty": "easy"
+  },
+  {
+    "id": "listen_017",
+    "english": "The deadline has been extended to the end of next month.",
+    "chinese": "截止日期已延长到下个月底。",
+    "category": "workplace",
+    "difficulty": "easy"
+  },
+  {
+    "id": "listen_018",
+    "english": "We should consider alternative solutions to reduce costs.",
+    "chinese": "我们应该考虑替代方案来降低成本。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_019",
+    "english": "It's essential that we maintain good relationships with our clients.",
+    "chinese": "与客户保持良好关系至关重要。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_020",
+    "english": "I'll forward you the email with all the relevant details.",
+    "chinese": "我会把包含所有相关细节的邮件转发给您。",
+    "category": "workplace",
+    "difficulty": "easy"
+  },
+  {
+    "id": "listen_021",
+    "english": "The quarterly report needs to be finalized before the board meeting.",
+    "chinese": "季度报告需要在董事会会议之前定稿。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_022",
+    "english": "Would it be possible to reschedule our call to later this afternoon?",
+    "chinese": "是否有可能把我们的通话改到今天下午晚些时候？",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_023",
+    "english": "Please don't hesitate to reach out if you have any questions.",
+    "chinese": "如有任何问题，请随时联系我们。",
+    "category": "workplace",
+    "difficulty": "easy"
+  },
+  {
+    "id": "listen_024",
+    "english": "The presentation went really well and the client was impressed.",
+    "chinese": "演示非常顺利，客户印象深刻。",
+    "category": "workplace",
+    "difficulty": "easy"
+  },
+  {
+    "id": "listen_025",
+    "english": "We need to address this issue before it escalates further.",
+    "chinese": "我们需要在问题进一步升级之前解决它。",
+    "category": "workplace",
+    "difficulty": "advanced"
+  },
+  {
+    "id": "listen_026",
+    "english": "I'd appreciate it if you could review the document by tomorrow.",
+    "chinese": "如果您能在明天之前审阅这份文件，我将不胜感激。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_027",
+    "english": "The training session has been postponed due to scheduling conflicts.",
+    "chinese": "由于时间安排冲突，培训课程已推迟。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_028",
+    "english": "Make sure to back up all important files before the system update.",
+    "chinese": "在系统更新之前，确保备份所有重要文件。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_029",
+    "english": "The client requested some modifications to the original design.",
+    "chinese": "客户要求对原始设计进行一些修改。",
+    "category": "workplace",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "listen_030",
+    "english": "I'm really looking forward to collaborating with you on this project.",
+    "chinese": "我非常期待与您在这个项目上合作。",
+    "category": "workplace",
+    "difficulty": "easy"
+  }
+]
